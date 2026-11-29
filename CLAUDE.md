@@ -209,7 +209,15 @@ Say "setup omc" or run `/oh-my-claudecode:omc-setup`.
 
 - **Haiku 4.5**: 변수명 리네이밍, 주석 추가, import 정리, 포맷팅, 단순 리팩토링
 - **Sonnet 4.6**: 새 함수·컴포넌트 작성, 테스트 작성, 버그 수정, 중급 코드 리뷰
-- **Opus 4.7**: 아키텍처 결정, 멀티파일 리팩토링, 보안 리뷰, 2시간 이상 막힌 디버깅
+- **Opus 5.5** (`claude-opus-5-5`): 아키텍처 결정, 멀티파일 리팩토링, 보안 리뷰, 2시간 이상 막힌 디버깅
+
+### 기본 패턴: Opus로 설계 → Sonnet으로 구현
+
+- **Opus 5.5 (설계 단계, `claude-opus-5-5`)**: 요구사항 분석 · PRD 작성 · 아키텍처/모듈 경계 설계 · 데이터·API 구조 설계 · 개발 계획(단계·검증 기준) 작성
+- **Sonnet (구현 단계)**: Opus가 만든 계획대로 화면 구현 · CRUD · API 연결 · 버그 수정 · 테스트 작성
+- **막힐 때만 Opus 재호출**: 같은 접근 2회 실패, 원인 불명 버그, 계획 자체가 틀렸다고 판단될 때
+- 반대 조합(Sonnet 설계 → Opus 구현)은 쓰지 않는다. 설계가 흐리면 구현이 좋아도 방향이 틀어진다.
+- 적용: 계획은 `planner`/`architect`/`Plan` 에이전트를 `model="opus"`로, 구현은 `executor`·`ios-engineer`·`android-engineer`·`kmp-engineer` 등을 `model="sonnet"`으로 호출한다.
 
 ### 작업 시작 시 모델 판단 체크리스트
 
