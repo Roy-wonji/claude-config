@@ -62,6 +62,8 @@ claude-config/
 | `agent-sdk-dev` | claude-plugins-official | 〃 | Agent SDK 앱 검증 |
 | `frontend-design` | claude-plugins-official | 〃 | 프런트엔드 디자인 |
 | `figma` | claude-plugins-official | 〃 | Figma 연동 (MCP) |
+| `context-mode` | context-mode | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 큰 도구 출력을 대화 밖에 보관하고 검색해 컨텍스트 절약 |
+| `claude-mem` | thedotmack | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AI 코딩 에이전트용 지속 기억 — 다음 세션이 지난 세션에서 이어서 시작 |
 
 > 플러그인 **소스/캐시(165MB)** 는 추적하지 않고 매니페스트 json 만 공유한다. 새 맥에서는 각 마켓플레이스를 추가 후 재설치한다.
 

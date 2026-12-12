@@ -152,7 +152,9 @@
     "claudex-loop@claudex-loop": true,
     "sentry@claude-plugins-official": true,
     "ralph-loop@claude-plugins-official": true,
-    "hookify@claude-plugins-official": true
+    "hookify@claude-plugins-official": true,
+    "context-mode@context-mode": true,
+    "claude-mem@thedotmack": true
   },
   "extraKnownMarketplaces": {
     "claude-code-warp": {
@@ -201,6 +203,18 @@
       "source": {
         "source": "github",
         "repo": "chaseai-yt/claudex-loop"
+      }
+    },
+    "context-mode": {
+      "source": {
+        "source": "github",
+        "repo": "mksglu/context-mode"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
       }
     }
   },

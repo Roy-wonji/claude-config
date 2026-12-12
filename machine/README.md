@@ -1,6 +1,6 @@
 # machine — 새 맥 셋업
 
-현재 맥의 Claude Code 전역 셋업(CLAUDE.md, settings.json, 훅, HUD, 플러그인 21개, 로컬 스킬)을 새 맥에 재현한다.
+현재 맥의 Claude Code 전역 셋업(CLAUDE.md, settings.json, 훅, HUD, 플러그인 23개, 로컬 스킬)을 새 맥에 재현한다.
 
 ## 사용법
 

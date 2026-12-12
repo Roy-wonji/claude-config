@@ -84,7 +84,9 @@ if [ -z "${SKIP_PLUGINS:-}" ]; then
     chopratejas/headroom \
     affaan-m/ecc \
     doodledood/claude-code-plugins \
-    chaseai-yt/claudex-loop; do
+    chaseai-yt/claudex-loop \
+    mksglu/context-mode \
+    thedotmack/claude-mem; do
     claude plugin marketplace add "$src" >/dev/null 2>&1 || warn "마켓플레이스 추가 실패(이미 있으면 무시): $src"
   done
 
