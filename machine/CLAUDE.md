@@ -271,3 +271,5 @@ When the user types `/graphify`, use the installed graphify skill or instruction
 - 여러 단계 구현·디자인 대조·마이그레이션 작업은 Ralph Loop로 진행한다. 시작 명령은 `/ralph-loop "<작업과 검증 기준>" --max-iterations <N> --completion-promise "<완료 문장>"`이다. 반복 횟수 상한과 완료 문장을 반드시 준다. 완료 문장은 검증 기준을 증거로 확인했을 때만 출력한다.
 - 위의 비용 제한(10분 무편집·같은 접근 2회 실패 시 멈춤, 승인 없는 세 번째 시도 금지)이 Ralph Loop보다 우선한다. 루프 안에서도 같은 접근이 두 번 실패하면 `/cancel-ralph`로 멈추고 보고한다.
 - 사용자가 같은 지적을 두 번 이상 하거나 지켜야 할 규칙이 생기면 `/hookify`로 훅 규칙을 만든다.
+
+@RTK.md

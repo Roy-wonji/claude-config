@@ -64,3 +64,11 @@
 원문 라이선스 전문은 각 저장소의 `LICENSE` 파일을 참조한다.
 스킬 내용 (SKILL.md, references/*) 은 원본을 거의 그대로 사용하며, 내부 변경이 발생할 경우
 본 파일 또는 커밋 로그에 기록한다.
+***
+
+## ingeun92/claude-code-configs
+
+- 출처: https://github.com/ingeun92/claude-code-configs (커밋 9d2c8bc)
+- 라이선스: README 에 MIT 표기 (저장소에 `LICENSE` 파일 없음)
+- 가져온 것: `machine/skills/polish`, `machine/skills/worklog`, `machine/scripts/generate-worklog.py`, `machine/rules/refactor-safety.md`
+- 내부 변경: rules 에 Swift·Kotlin 경로 추가, worklog 의 심볼릭 링크 쓰기 거부·마커 이스케이프·exclude 개행·동명 디렉터리 안내
