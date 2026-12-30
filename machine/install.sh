@@ -29,7 +29,7 @@ fi
 # 2) 핵심 설정 설치 (백업 후 덮어쓰기)
 log "기존 설정 백업: $BACKUP"
 mkdir -p "$CLAUDE_DIR" "$BACKUP"
-for item in CLAUDE.md settings.json hooks hud scripts; do
+for item in CLAUDE.md RTK.md settings.json hooks hud scripts rules; do
   if [ -e "$CLAUDE_DIR/$item" ]; then cp -R "$CLAUDE_DIR/$item" "$BACKUP/"; fi
 done
 # skills 는 덮어쓰기 전에 백업한다. gstack 은 1GB 가까워 제외하고 아래에서 기존 것을 건드리지 않는다.
@@ -37,9 +37,10 @@ if [ -d "$CLAUDE_DIR/skills" ]; then
   rsync -a --exclude gstack "$CLAUDE_DIR/skills/" "$BACKUP/skills/"
 fi
 
-log "CLAUDE.md · hooks · hud · scripts 설치"
+log "CLAUDE.md · hooks · hud · scripts · rules 설치"
 cp "$HERE/CLAUDE.md" "$CLAUDE_DIR/CLAUDE.md"
-for d in hooks hud scripts; do
+cp "$HERE/RTK.md" "$CLAUDE_DIR/RTK.md"
+for d in hooks hud scripts rules; do
   mkdir -p "$CLAUDE_DIR/$d"
   rsync -a "$HERE/$d/" "$CLAUDE_DIR/$d/"
 done
@@ -160,6 +161,7 @@ if command -v claude >/dev/null && ! (cd "$HOME" && claude mcp get chunkhound 2>
   claude mcp add -s user chunkhound -- sh -c "$CH_MCP" >/dev/null || FAILED+=("mcp:chunkhound")
 fi
 command -v chunkhound >/dev/null || warn "chunkhound 없음: uv tool install --python 3.12 'chunkhound==6.1.0'"
+command -v rtk >/dev/null || warn "rtk 없음: brew install rtk"
 command -v ollama >/dev/null || warn "ollama 없음: brew install ollama && brew services start ollama && ollama pull qwen3-embedding:0.6b"
 
 log "완료. 백업: $BACKUP"

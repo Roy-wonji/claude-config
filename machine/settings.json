@@ -1,5 +1,6 @@
 {
   "respectGitignore": false,
+  "language": "한국어",
   "env": {
     "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
     "ENABLE_TOOL_SEARCH": "true",
@@ -72,6 +73,11 @@
             "type": "command",
             "command": "$HOME/.claude/hooks/block-git-push.sh",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "if command -v rtk >/dev/null 2>&1; then exec rtk hook claude; fi",
+            "timeout": 10
           }
         ]
       }
@@ -129,7 +135,8 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "sh ${CLAUDE_CONFIG_DIR:-$HOME/.claude}/hud/omc-hud-cache.sh ${CLAUDE_CONFIG_DIR:-$HOME/.claude}/hud/omc-hud.mjs"
+    "command": "node \"$HOME/.claude/scripts/statusline-hud.mjs\"",
+    "padding": 0
   },
   "enabledPlugins": {
     "agent-council@team-attention-plugins": true,

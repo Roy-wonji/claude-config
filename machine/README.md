@@ -2,6 +2,8 @@
 
 현재 맥의 Claude Code 전역 셋업(CLAUDE.md, settings.json, 훅, HUD, 플러그인 23개, 로컬 스킬)을 새 맥에 재현한다.
 
+`skills/polish`, `skills/worklog`(claude-mem 기록 → `WORKLOG.md`), `rules/refactor-safety.md` 도 함께 설치한다. ingeun92 저장소의 `statusline-hud.mjs`(statusLine), RTK 훅(`brew install rtk` 필요), superpowers 계열 스킬 5개도 포함한다.
+
 ## 사용법
 
 ```bash
